@@ -8,7 +8,7 @@
 
 ## Basic information
 
-This project is based on [AMS iAQ Core C CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress!
+This project is based on [AMS iAQ Core C CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress! **For Usage please read the [Readme](https://github.com/HomeKidd/ams-iaq-core-c/blob/master/README.md) file!**
 </br>
 
 <a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
